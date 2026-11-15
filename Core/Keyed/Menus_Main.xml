@@ -353,7 +353,7 @@
   <!-- EN: Preparing upload -->
   <PreparingWorkshopUpload>アップロードの準備中</PreparingWorkshopUpload>
   <!-- EN: Preparing {0} for upload failed, the mod was not uploaded: -->
-  <WorkshopUploadStagingFailed>{0}のアップロードの準備に失敗したため,このMODはアップロードされませんでした:</WorkshopUploadStagingFailed>
+  <WorkshopUploadStagingFailed>{0}のアップロードの準備に失敗したため,MODのアップロードを取り消しました:</WorkshopUploadStagingFailed>
   <!-- EN: Too many (max {0}):  -->
   <TooMany>多すぎます(最大 {0}):</TooMany>
   <!-- EN: Can be updated on Workshop, since you are the author. -->
