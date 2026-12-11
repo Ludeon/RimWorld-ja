@@ -25,8 +25,8 @@
   <CameraDolly.label>カメラを動かす</CameraDolly.label>
   <!-- EN: Move the camera by clicking and dragging the MOUSE BUTTON 3 (middle button) or with the {Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right} keys. -->
   <CameraDolly.helpText>カメラを動かすには,MOUSE BUTTON 3を押したままドラッグするか,{Key:MapDolly_Up}-{Key:MapDolly_Left}-{Key:MapDolly_Down}-{Key:MapDolly_Right}キーを使います.</CameraDolly.helpText>
-  <!-- EN: Move the camera by using the D-pad. -->
-  <CameraDolly.helpTextController>カメラを動かすには十字キーを使ってください.</CameraDolly.helpTextController>
+  <!-- EN: Move the camera by using the left joystick. -->
+  <CameraDolly.helpTextController>カメラを動かすには左ジョイスティックを使ってください.</CameraDolly.helpTextController>
   
   <!-- EN: Camera zoom -->
   <CameraZoom.label>ズームイン・アウトを覚える</CameraZoom.label>

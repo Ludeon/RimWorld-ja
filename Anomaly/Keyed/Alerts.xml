@@ -23,6 +23,8 @@
   <CreepJoinerTimeoutDesc>以下の訪問者は無視されたと感じており,動揺を強めています</CreepJoinerTimeoutDesc>
   <!-- EN: Select a colonist and right-click on the visitor.\n\nAct quickly... they don't like being ignored. -->
   <CreepJoinerTimeoutDescAppended>入植者を選択した後に,訪問者を右クリックします.\n\n急いで行動しましょう...彼らは無視されることは好みません.</CreepJoinerTimeoutDescAppended>
+  <!-- EN: Select a colonist and press the left trigger button on the visitor.\n\nAct quickly... they don't like being ignored. -->
+  <CreepJoinerTimeoutDescAppendedController>入植者を選択した後に,訪問者に対して左トリガーボタンを押します.\n\n急いで行動しましょう...彼らは無視されることは好みません.</CreepJoinerTimeoutDescAppendedController>
 
   <!-- EN: Undercave unstable -->
   <Alert_UndercaveUnstable>洞窟が不安定</Alert_UndercaveUnstable>
